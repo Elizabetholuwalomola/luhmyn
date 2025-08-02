@@ -1,0 +1,87 @@
+:root {
+  --color-primary: #002336;
+  --color-secondary: #002f48;
+  --color-accent-1: #cc584d;
+  --color-accent-2: #dad9d9;
+  --color-text-light: #ffffff;
+  --color-text-dark: #0d0605;
+  --color-button: #0077b6;
+
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Nunito Sans', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-text-light);
+  color: var(--color-text-dark);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.page-wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 112px 0;
+}
+
+.two-col-layout {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+@media (max-width: 992px) {
+  .two-col-layout {
+    flex-direction: column;
+    text-align: center;
+  }
+  .two-col-layout > div {
+    width: 100% !important;
+  }
+  .section {
+    padding: 80px 0;
+  }
+}
+.container {
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* Only box it on large desktop screens */
+@media screen and (min-width: 1440px) {
+  .container {
+    max-width: 1650px;
+    margin: 0 auto;
+  }
+}
